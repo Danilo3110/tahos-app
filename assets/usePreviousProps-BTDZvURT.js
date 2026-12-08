@@ -1,0 +1,1 @@
+import{ei as e,ri as t}from"./index-DCebnnuc.js";var n=t(e()),r=e=>{let t=n.useRef({});return n.useEffect(()=>{t.current=e}),t.current};export{r as t};

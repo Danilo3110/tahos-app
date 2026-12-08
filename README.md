@@ -29,10 +29,12 @@ maintained in a private repository.
 - **Alarms** — configurable first, second and final warnings (days before the deadline, priority colours) and an
   alarm overview with filters.
 - **Reports** — upload and download of PDF report documents.
-- **Home overview** — counters for active alarms, deadlines due within 7 days, clients, vehicles and drivers.
+- **Home overview** — counters for active alarms, deadlines due within 7 days, clients, vehicles and drivers,
+  plus the most urgent deadlines and quick links.
 - **Messages and notifications** — chat between the service provider and clients, counters for new messages and
   alarms, with browser notifications.
-- **UI** — Serbian (Latin script) and English, light and dark theme.
+- **UI** — Serbian (Latin script) and English, light and dark theme, responsive layout for desktop, tablet and
+  phone.
 
 ## Repository contents
 
