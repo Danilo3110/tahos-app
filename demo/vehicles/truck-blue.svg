@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3edf8"/>
+      <stop offset="1" stop-color="#c9d9ec"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d6fa8"/>
+      <stop offset="1" stop-color="#2b5282"/>
+    </linearGradient>
+    <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9eef5"/>
+      <stop offset="1" stop-color="#c8d2df"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" fill="url(#sky)"/>
+  <path d="M0 214 C80 196 150 204 220 198 C300 190 380 200 480 188 L480 320 L0 320 Z" fill="#ffffff" opacity="0.35"/>
+  <rect y="246" width="480" height="74" fill="#3a4250"/>
+  <g fill="#f5f1e6" opacity="0.8">
+    <rect x="18" y="281" width="46" height="5" rx="2.5"/>
+    <rect x="112" y="281" width="46" height="5" rx="2.5"/>
+    <rect x="206" y="281" width="46" height="5" rx="2.5"/>
+    <rect x="300" y="281" width="46" height="5" rx="2.5"/>
+    <rect x="394" y="281" width="46" height="5" rx="2.5"/>
+  </g>
+  <ellipse cx="236" cy="252" rx="188" ry="9" fill="#000" opacity="0.25"/>
+  <rect x="54" y="80" width="250" height="130" rx="8" fill="url(#box)"/>
+  <rect x="54" y="80" width="250" height="14" rx="7" fill="#ffffff" opacity="0.18"/>
+  <g stroke="#000" stroke-opacity="0.12" stroke-width="2">
+    <line x1="116" y1="88" x2="116" y2="204"/>
+    <line x1="179" y1="88" x2="179" y2="204"/>
+    <line x1="242" y1="88" x2="242" y2="204"/>
+  </g>
+  <text x="179" y="156" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff" opacity="0.92" letter-spacing="4">TAHOS</text>
+  <rect x="50" y="208" width="380" height="16" rx="4" fill="#232a33"/>
+  <path d="M316 102 L386 102 C398 102 406 108 410 120 L424 170 C426 176 426 182 426 188 L426 214 L316 214 Z" fill="url(#cab)"/>
+  <path d="M336 112 L382 112 C390 112 395 116 398 124 L408 158 L336 158 Z" fill="#cfe3f5"/>
+  <path d="M336 112 L382 112 C390 112 395 116 398 124 L401 134 L336 134 Z" fill="#ffffff" opacity="0.45"/>
+  <rect x="320" y="166" width="14" height="4" rx="2" fill="#000" opacity="0.25"/>
+  <rect x="412" y="190" width="16" height="10" rx="3" fill="#ffe7a3"/>
+  <rect x="306" y="96" width="10" height="118" rx="3" fill="#232a33"/>
+  <g>
+    <circle cx="112" cy="226" r="27" fill="#1b1f26"/>
+    <circle cx="112" cy="226" r="12" fill="#c9ced6"/>
+    <circle cx="176" cy="226" r="27" fill="#1b1f26"/>
+    <circle cx="176" cy="226" r="12" fill="#c9ced6"/>
+    <circle cx="380" cy="226" r="27" fill="#1b1f26"/>
+    <circle cx="380" cy="226" r="12" fill="#c9ced6"/>
+  </g>
+</svg>

@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 1842 >>
+stream
+0.718 0.573 0.200 rg
+0 732 595 110 re f
+1 1 1 rg
+BT /F2 11 Tf 48 780 Td (TAHOS LAT) Tj ET
+BT /F2 22 Tf 48 752 Td (Vehicle inspection report) Tj ET
+0.15 0.15 0.15 rg
+BT /F1 11 Tf 48 700 Td (Technical check, tachograph calibration and equipment status of the vehicle.) Tj ET
+0.718 0.573 0.200 rg
+BT /F2 12 Tf 48 670 Td (Inspection result) Tj ET
+0.15 0.15 0.15 rg
+BT /F1 10.5 Tf 48 650 Td (Result: PASSED) Tj ET
+BT /F1 10.5 Tf 48 634 Td (Tachograph: calibrated, seals intact) Tj ET
+BT /F1 10.5 Tf 48 618 Td (Speed limiter: set to 90 km/h) Tj ET
+BT /F1 10.5 Tf 48 602 Td (Next periodic inspection: in 12 months) Tj ET
+0.718 0.573 0.200 rg
+BT /F2 12 Tf 48 572 Td (Notes) Tj ET
+0.15 0.15 0.15 rg
+BT /F1 10.5 Tf 48 552 Td (Fire extinguisher must be serviced before the next trip.) Tj ET
+BT /F1 10.5 Tf 48 536 Td (First aid kit complete.) Tj ET
+0.95 0.93 0.88 rg
+48 500 490 22 re f
+0.15 0.15 0.15 rg
+BT /F2 10 Tf 54 507 Td (Check) Tj ET
+BT /F2 10 Tf 274 507 Td (Status) Tj ET
+BT /F2 10 Tf 394 507 Td (Valid until) Tj ET
+BT /F1 10 Tf 54 485 Td (Roadworthiness test) Tj ET
+BT /F1 10 Tf 274 485 Td (OK) Tj ET
+BT /F1 10 Tf 394 485 Td (next year) Tj ET
+0.85 0.85 0.85 RG 0.5 w
+48 478 m 538 478 l S
+BT /F1 10 Tf 54 463 Td (Tachograph calibration) Tj ET
+BT /F1 10 Tf 274 463 Td (OK) Tj ET
+BT /F1 10 Tf 394 463 Td (in 2 years) Tj ET
+0.85 0.85 0.85 RG 0.5 w
+48 456 m 538 456 l S
+BT /F1 10 Tf 54 441 Td (Fire extinguisher) Tj ET
+BT /F1 10 Tf 274 441 Td (SERVICE) Tj ET
+BT /F1 10 Tf 394 441 Td (expired) Tj ET
+0.85 0.85 0.85 RG 0.5 w
+48 434 m 538 434 l S
+BT /F1 10 Tf 54 419 Td (First aid kit) Tj ET
+BT /F1 10 Tf 274 419 Td (OK) Tj ET
+BT /F1 10 Tf 394 419 Td (in 6 months) Tj ET
+0.85 0.85 0.85 RG 0.5 w
+48 412 m 538 412 l S
+0.45 0.45 0.45 rg
+BT /F1 9 Tf 48 48 Td (Sample document from the Tahos LAT demo. All companies, vehicles and people are fictional.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2344
+%%EOF
