@@ -1,1 +1,0 @@
-import{Jn as e,Xn as t,Zn as n}from"./index-DCebnnuc.js";function r(r,i){n(2,arguments);var a=t(r),o=e(i);return isNaN(o)?new Date(NaN):(o&&a.setDate(a.getDate()+o),a)}export{r as t};
