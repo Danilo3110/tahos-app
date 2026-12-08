@@ -1,0 +1,1 @@
+import{Xn as e,Yn as t,qn as n}from"./index-Da38NqNI.js";function r(r,i){e(2,arguments);var a=t(r),o=n(i);return isNaN(o)?new Date(NaN):(o&&a.setDate(a.getDate()+o),a)}export{r as t};
