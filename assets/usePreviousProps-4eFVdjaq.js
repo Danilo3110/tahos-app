@@ -1,0 +1,1 @@
+import{ai as e,ni as t}from"./index-qje9qgnb.js";var n=e(t()),r=e=>{let t=n.useRef({});return n.useEffect(()=>{t.current=e}),t.current};export{r as t};
